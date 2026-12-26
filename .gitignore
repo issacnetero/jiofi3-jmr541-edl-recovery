@@ -1,0 +1,12 @@
+# NEVER commit device dumps, firmware or programmer files
+*.bin
+*.img
+*.mbn
+*.elf
+*.cmm
+dump*/
+nand_full*
+*_full.bin
+interesting.txt
+logs/
+__pycache__/
